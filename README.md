@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة devpi_client للغة APL
 
 مكتبة devpi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `devpi`.
